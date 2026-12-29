@@ -2,7 +2,7 @@
 
 How far ahead can a small recurrent network forecast the weather at Orly airport? This repository holds a deep learning lab in PyTorch (RNN, GRU and LSTM on measurements taken every 3 hours) and a follow-up study that tests its conclusions with five runs per model, a control training and stronger baselines.
 
-**Article (in French, 4 pages): [report/article_orly.pdf](report/article_orly.pdf)**
+**Article (in French, 5 pages): [report/article_orly.pdf](report/article_orly.pdf)**
 
 ![Forecast error against the horizon for temperature, pressure and humidity](docs/horizon.png)
 
